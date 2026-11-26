@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Group 17: a coin-operated sanitary pad vending machine for schools, colleges and public spaces — wall-mounted steel cabinet, three motor-driven spiral coils, coin acceptor and collection tray.">
+  <title>Sanitary Pad Vending Machine — Group 17 | Engineering Journal</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sanitary Pad Vending Machine — Group 17">
+  <meta property="og:description" content="Coin-operated, wall-mounted sanitary pad vending machine: CAD design, build, electronics and working demo.">
+  <meta property="og:image" content="media/images/project-poster.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d1117'/%3E%3Crect x='3' y='3' width='26' height='26' fill='none' stroke='%23e0559a' stroke-width='2'/%3E%3Ctext x='16' y='21' font-size='11' font-family='monospace' font-weight='700' text-anchor='middle' fill='%23e0559a'%3EG17%3C/text%3E%3C/svg%3E">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("spvm-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark" aria-hidden="true">SV</span>
+      <span class="brand-type"><strong>Pad Vending Machine</strong><small>Group 17 · Makerspace</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#problem">Problem</a>
+      <a href="#how">How it works</a>
+      <a href="#journey">Journey</a>
+      <a href="#design">Design &amp; CAD</a>
+      <a href="#simulator">Simulator</a>
+      <a href="#electronics">Electronics</a>
+      <a href="#testing">Testing</a>
+      <a href="#status">Status</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#team">Team</a>
+    </nav>
+    <div class="header-actions">
+      <button class="tool-button" id="share-button" type="button">Share</button>
+      <button class="tool-button" id="theme-toggle" type="button">Light</button>
+      <button class="tool-button" id="presentation-toggle" type="button" aria-pressed="false">Present</button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Group 17 · Makerspace Project</p>
+          <h1 id="hero-title">Sanitary Pad Vending Machine <span class="h1-sub">— Automated, hygienic and private access to sanitary pads, 24/7</span></h1>
+          <p class="hero-lede">Many girls and women in schools, colleges and public places cannot get a sanitary pad quickly and privately when they need one. Our project is a wall-mounted, coin-operated vending machine: a steel cabinet with three motor-driven spiral coils that push one pad at a time into a collection tray after a coin is accepted. The machine is assembled and has been demonstrated dispensing a pad after a coin is inserted.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#journey">Explore the build <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#demo">Watch it work</a>
+            <a class="button button-quiet" href="#simulator">Try the simulator</a>
+          </div>
+          <p class="hero-team"><span class="hero-team-label">Team</span> Group 17 — <span data-team-inline>[team member names]</span></p>
+          <p class="hero-team"><span class="hero-team-label">Project Guide</span> <span data-guide>[guide name]</span></p>
+        </div>
+        <figure class="hero-figure">
+          <img src="media/images/project-poster.jpg" width="1024" height="765" alt="Project poster: overview, objectives, CAD cabinet design, physical prototype, working principle and key benefits" data-lightbox data-caption="Project summary poster">
+          <figcaption><span class="label-chip label-chip-accent">Poster</span> Project summary — click to enlarge.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 02 PROBLEM ============ -->
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 02</p>
+          <h2 id="problem-title">The problem, and our objectives</h2>
+        </header>
+        <div class="prose">
+          <p class="lede">A period can start unexpectedly — in a classroom, a college corridor, a bus stand or an office. If no pad is available nearby, a student may miss classes or go home early, and asking for one can be embarrassing.</p>
+          <p>Shops are not always open or close by, and staff-held stock depends on someone being available. A vending machine mounted in a washroom or common area gives anyone a pad on demand, at any hour, without having to ask. Our aim was to understand, design in CAD and build a compact, reliable and low-maintenance machine that does exactly this.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🛡️</div>
+            <h3>Improve hygiene access</h3>
+            <p>Make sanitary pads available on demand in schools, colleges and public spaces to improve menstrual hygiene.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">👆</div>
+            <h3>Quick, user-friendly</h3>
+            <p>Insert a coin and collect — no staff, no queue, no need to ask anyone.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">⚙️</div>
+            <h3>Compact, low-maintenance</h3>
+            <p>A wall-mounted steel cabinet with simple spiral dispensers that are easy to refill and service.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🕒</div>
+            <h3>24/7 and private</h3>
+            <p>Available at any hour, with no human interaction, so the user keeps their privacy and dignity.</p>
+          </article>
+        </div>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="compare-caption">
+          <table>
+            <caption id="compare-caption">Ways of getting a pad in an institution, compared</caption>
+            <thead>
+              <tr><th scope="col">Approach</th><th scope="col">Advantages</th><th scope="col">Limitations</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Buying from a shop</th><td>Wide choice of products.</td><td>Not always nearby or open; leaving class or campus; can feel embarrassing.</td></tr>
+              <tr><th scope="row">Stock kept by staff / office</th><td>Free or cheap; no equipment needed.</td><td>Depends on a person being present; the user has to ask; limited hours.</td></tr>
+              <tr class="row-highlight"><th scope="row">Vending machine (this project)</th><td>Self-service, private, available 24/7; one pad per coin; easy to refill.</td><td>Needs a power supply, periodic refilling and coin collection; accepts coins only in its current form.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <blockquote class="question">
+          <p class="eyebrow">The question we are answering</p>
+          <p>Can a compact, wall-mounted machine reliably dispense exactly one sanitary pad each time a valid coin is inserted — hygienically, privately and without anyone having to staff it?</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 03 HOW IT WORKS ============ -->
+    <section class="section section-tinted" id="how" aria-labelledby="how-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 03</p>
+          <h2 id="how-title">How it works</h2>
+          <p class="sub">Four steps for the user; a simple chain of signal, motor and gravity inside the cabinet.</p>
+        </header>
+
+        <div class="flow">
+          <div class="flow-step"><span class="num">01</span><h3>Select</h3><p>The user chooses a column. The front panel has viewing windows at each coil, so the stock can be seen.</p></div>
+          <div class="flow-step"><span class="num">02</span><h3>Activate</h3><p>A coin is inserted. The coin acceptor checks it and sends a pulse signal to the controller; invalid coins are returned.</p></div>
+          <div class="flow-step"><span class="num">03</span><h3>Dispense</h3><p>The controller runs that column's motor for one revolution. The spiral coil turns and pushes the front pad off the end of the rail.</p></div>
+          <div class="flow-step"><span class="num">04</span><h3>Collect</h3><p>The pad falls into the collection tray at the bottom-left and is taken out through the delivery opening.</p></div>
+        </div>
+
+        <figure class="schematic">
+          <figcaption class="figure-label"><span class="label-chip label-chip-warn">Conceptual block diagram</span> FIG. 1 — Signal, power and product paths</figcaption>
+          <div class="schematic-scroll" tabindex="0" role="region" aria-label="Block diagram, scrollable on small screens">
+            <svg viewBox="0 0 960 330" role="img" aria-labelledby="bd-title bd-desc">
+              <title id="bd-title">Block diagram of the vending machine</title>
+              <desc id="bd-desc">Mains power feeds an SMPS power supply, which powers the coin acceptor, controller and three spiral motors. The coin acceptor sends a pulse to the controller, which drives one of three motors. The coil pushes a pad into the collection tray.</desc>
+              <defs>
+                <marker id="arr-sig" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="fill-steel"/></marker>
+                <marker id="arr-pwr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="fill-warn"/></marker>
+                <marker id="arr-prod" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="fill-accent"/></marker>
+              </defs>
+              <rect x="20" y="30" width="150" height="64" class="s-box"/>
+              <text x="95" y="60" text-anchor="middle" class="s-text">Mains supply</text>
+              <text x="95" y="80" text-anchor="middle" class="s-small">AC input</text>
+
+              <rect x="20" y="210" width="150" height="64" class="s-box"/>
+              <text x="95" y="240" text-anchor="middle" class="s-text">SMPS</text>
+              <text x="95" y="260" text-anchor="middle" class="s-small">DC power supply</text>
+
+              <rect x="240" y="30" width="170" height="64" class="s-box s-box-accent"/>
+              <text x="325" y="60" text-anchor="middle" class="s-text">Coin acceptor</text>
+              <text x="325" y="80" text-anchor="middle" class="s-small">validates coin → pulse</text>
+
+              <rect x="480" y="30" width="170" height="64" class="s-box"/>
+              <text x="565" y="60" text-anchor="middle" class="s-text">Controller</text>
+              <text x="565" y="80" text-anchor="middle" class="s-small">counts credit → motor</text>
+
+              <rect x="720" y="10" width="200" height="44" class="s-box"/>
+              <text x="820" y="38" text-anchor="middle" class="s-text">Motor + coil 1</text>
+              <rect x="720" y="64" width="200" height="44" class="s-box"/>
+              <text x="820" y="92" text-anchor="middle" class="s-text">Motor + coil 2</text>
+              <rect x="720" y="118" width="200" height="44" class="s-box"/>
+              <text x="820" y="146" text-anchor="middle" class="s-text">Motor + coil 3</text>
+
+              <rect x="720" y="230" width="200" height="64" class="s-box s-box-accent"/>
+              <text x="820" y="260" text-anchor="middle" class="s-text">Collection tray</text>
+              <text x="820" y="280" text-anchor="middle" class="s-small">user collects pad</text>
+
+              <path d="M95 94 V206" class="s-power" marker-end="url(#arr-pwr)"/>
+              <path d="M170 242 H325 V98" class="s-power" marker-end="url(#arr-pwr)"/>
+              <path d="M325 242 H565 V98" class="s-power" marker-end="url(#arr-pwr)"/>
+              <path d="M410 62 H476" class="s-signal" marker-end="url(#arr-sig)"/>
+              <text x="443" y="54" text-anchor="middle" class="s-small">pulse</text>
+              <path d="M650 50 H690 V32 H716" class="s-signal" marker-end="url(#arr-sig)"/>
+              <path d="M650 62 H690 V86 H716" class="s-signal"  marker-end="url(#arr-sig)"/>
+              <path d="M650 74 H680 V140 H716" class="s-signal" marker-end="url(#arr-sig)"/>
+              <path d="M820 162 V226" class="s-product" marker-end="url(#arr-prod)"/>
+              <text x="832" y="200" class="s-small">pad drops</text>
+            </svg>
+          </div>
+          <div class="legend"><span><i style="border-color: var(--steel)"></i>signal</span><span><i style="border-color: var(--warn); border-top-style: dashed"></i>power</span><span><i style="border-color: var(--accent)"></i>product</span></div>
+        </figure>
+        <p class="prose" style="margin-top:14px;color:var(--muted);font-size:0.92em">The block diagram shows the intended function. Exact wiring, supply voltage and controller part numbers are not recorded on this page yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ 04 JOURNEY ============ -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 04</p>
+          <h2 id="journey-title">Engineering journey</h2>
+          <p class="sub">How the machine came together, from CAD to a working demo, with our real photographs and videos. Click any photo to enlarge it.</p>
+        </header>
+
+        <div class="journey">
+          <article class="step">
+            <div class="step-media">
+              <video controls preload="metadata" playsinline poster="media/images/cad-cabinet-walkthrough-poster.jpg">
+                <source src="media/videos/cad-cabinet-walkthrough.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div>
+              <p class="step-tag">Step 01 · CAD design</p>
+              <h3>Cabinet and dispenser layout in SolidWorks</h3>
+              <ul>
+                <li>The cabinet was modelled as a wall-mounted box with a hinged front door.</li>
+                <li>Three horizontal dispensing rails, each with a spiral coil and a motor at the right-hand end.</li>
+                <li>Collection tray placed at the bottom-left, under the outlet end of the coils.</li>
+                <li>Space on the right for the coin acceptor, power supply and wiring.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-media">
+              <img src="media/images/cabinet-interior.jpg" width="1600" height="1204" loading="lazy" alt="Open steel cabinet showing three spiral coils on aluminium rails, motors at the right end, collection tray at bottom-left and the coin acceptor on the door" data-lightbox data-caption="Cabinet interior: three spiral dispensers, tray and door-mounted coin acceptor">
+            </div>
+            <div>
+              <p class="step-tag">Step 02 · Cabinet and dispensers</p>
+              <h3>Steel cabinet with three spiral coils</h3>
+              <ul>
+                <li>Powder-coated sheet-steel cabinet with a full-height hinged door.</li>
+                <li>Each coil sits on a formed rail fixed to the back panel; pads stand between the coil turns.</li>
+                <li>Bottom-left: the collection tray (chute) that catches the dispensed pad.</li>
+                <li>Right side: switching power supply (SMPS) and the coin acceptor mounted on the inside of the door.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-media">
+              <img src="media/images/spiral-motors.jpg" width="1204" height="1600" loading="lazy" alt="Close-up of three black geared vending motors with small switch boards, connected with spiral-wrapped wires" data-lightbox data-caption="Spiral motors with position-sensing boards and wrapped wiring">
+            </div>
+            <div>
+              <p class="step-tag">Step 03 · Drive and wiring</p>
+              <h3>Geared spiral motors</h3>
+              <ul>
+                <li>One geared motor per coil, bolted to a bracket at the end of each rail.</li>
+                <li>Each motor has a small board with a switch that signals when one full turn is complete, so exactly one pad is pushed out per vend.</li>
+                <li>Motor wires are bundled in spiral wrap and run down the side of the cabinet to the controller.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="step-media">
+              <img src="media/images/coin-acceptor.jpg" width="1197" height="1600" loading="lazy" alt="Front panel coin acceptor with coin slot, PLEASE INSERT COIN label and coin return cup" data-lightbox data-caption="Coin acceptor on the front panel">
+            </div>
+            <div>
+              <p class="step-tag">Step 04 · User interface</p>
+              <h3>Coin acceptor and front panel</h3>
+              <ul>
+                <li>Coin slot at the top, “Please insert coin” label, and coin-return cup at the bottom.</li>
+                <li>The acceptor validates the coin and outputs a pulse; rejected coins drop into the return cup.</li>
+                <li>Printed front panel with three viewing windows to the coils and the delivery opening at the bottom-left.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step" id="demo">
+            <div class="step-media">
+              <video controls preload="metadata" playsinline poster="media/images/working-demo-poster.jpg">
+                <source src="media/videos/working-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div>
+              <p class="step-tag">Step 05 · Working demo</p>
+              <h3>Insert a coin, collect a pad</h3>
+              <ul>
+                <li>A coin is inserted at the front panel; the coin acceptor display counts it.</li>
+                <li>The motor turns the coil and a pad drops into the tray.</li>
+                <li>The pad is collected from the delivery opening at the bottom.</li>
+              </ul>
+              <p><span class="label-chip label-chip-ok">Demonstrated</span> Coin → dispense → collect works end to end.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 DESIGN & CAD ============ -->
+    <section class="section section-tinted" id="design" aria-labelledby="design-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 05</p>
+          <h2 id="design-title">Design and CAD</h2>
+          <p class="sub">The cabinet and its internal assembly were modelled in SolidWorks before building.</p>
+        </header>
+
+        <div class="media-grid">
+          <figure class="media-card">
+            <video controls preload="metadata" playsinline poster="media/images/cad-door-animation-poster.jpg">
+              <source src="media/videos/cad-door-animation.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Door opening animation</strong>SolidWorks assembly: the hinged front door with viewing windows swings open to reveal the coils.</figcaption>
+          </figure>
+          <figure class="media-card">
+            <video controls preload="metadata" playsinline poster="media/images/cad-cabinet-walkthrough-poster.jpg">
+              <source src="media/videos/cad-cabinet-walkthrough.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Cabinet walkthrough</strong>Internal layout: three dispensing rails with motors, collection tray and door partition.</figcaption>
+          </figure>
+        </div>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="spec-caption">
+          <table>
+            <caption id="spec-caption">Design specification</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Design choice</th><th scope="col">Reason</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Enclosure</th><td>Wall-mounted sheet-steel cabinet, powder-coated, hinged lockable door</td><td>Strong, tamper-resistant, easy to clean; saves floor space in washrooms</td></tr>
+              <tr><th scope="row">Dispensing</th><td>3 horizontal spiral coils on formed rails</td><td>Simple, proven vending method; one pad per coil turn; three columns give more capacity</td></tr>
+              <tr><th scope="row">Drive</th><td>One geared motor per coil with turn-sensing switch</td><td>High torque at low speed; the switch stops the coil after exactly one turn</td></tr>
+              <tr><th scope="row">Payment</th><td>Coin acceptor with pulse output</td><td>Works without network or app; rejects invalid coins</td></tr>
+              <tr><th scope="row">Delivery</th><td>Collection tray at bottom-left, opening in the front panel</td><td>Gravity delivery, no extra mechanism; pad stays inside until collected</td></tr>
+              <tr><th scope="row">Viewing windows</th><td>Three windows in the door, one per coil</td><td>User and refiller can see the remaining stock</td></tr>
+              <tr><th scope="row">Overall dimensions</th><td><em>[to be added from the CAD drawing]</em></td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 SIMULATOR ============ -->
+    <section class="section" id="simulator" aria-labelledby="sim-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 06</p>
+          <h2 id="sim-title">Interactive dispense simulator</h2>
+          <p class="sub">Insert a coin, pick a column and watch the coil push one pad into the tray. Front view of the cabinet with the door open.</p>
+        </header>
+
+        <div class="sim">
+          <p class="sim-banner">Simulator — simplified logic for explanation only. Not connected to the real machine.</p>
+          <svg id="sim-svg" viewBox="0 0 640 420" role="img" aria-label="Animated cabinet with three spiral coils and a collection tray">
+            <rect x="20" y="20" width="600" height="380" class="sim-cabinet"/>
+            <g id="sim-rows"></g>
+            <rect x="40" y="320" width="130" height="62" class="sim-tray"/>
+            <text x="105" y="356" text-anchor="middle" class="sim-label">TRAY</text>
+            <g id="sim-tray-pads"></g>
+            <text x="590" y="395" text-anchor="end" class="sim-label">motors →</text>
+          </svg>
+          <div class="sim-panel">
+            <div class="sim-display" aria-live="polite"><span class="big" id="sim-credit">00</span><span id="sim-message">PLEASE INSERT COIN</span></div>
+            <div class="sim-buttons">
+              <button class="sim-btn sim-btn-coin" id="sim-coin" type="button">Insert coin</button>
+              <button class="sim-btn" data-column="0" type="button" disabled>Coil 1</button>
+              <button class="sim-btn" data-column="1" type="button" disabled>Coil 2</button>
+              <button class="sim-btn" data-column="2" type="button" disabled>Coil 3</button>
+            </div>
+            <p class="sim-stock" id="sim-stock"></p>
+            <button class="tool-button" id="sim-reset" type="button">Refill &amp; reset</button>
+            <ol class="sim-log" id="sim-log" aria-label="Event log"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 ELECTRONICS ============ -->
+    <section class="section section-tinted" id="electronics" aria-labelledby="elec-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 07</p>
+          <h2 id="elec-title">Electronics and control</h2>
+          <p class="sub">Components identified in the build photographs.</p>
+        </header>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="bom-caption">
+          <table>
+            <caption id="bom-caption">Main components</caption>
+            <thead><tr><th scope="col">Component</th><th scope="col">Qty</th><th scope="col">Function</th><th scope="col">Where</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Coin acceptor (pulse output)</th><td>1</td><td>Validates coins, returns invalid ones, sends a pulse per accepted coin</td><td>Door, front panel</td></tr>
+              <tr><th scope="row">Controller board</th><td>1</td><td>Counts credit, selects and runs a motor, stops it on the turn switch</td><td>Door, next to the coin acceptor</td></tr>
+              <tr><th scope="row">Geared vending motor with turn switch</th><td>3</td><td>Rotates its spiral coil exactly one turn per vend</td><td>Right end of each rail</td></tr>
+              <tr><th scope="row">Spiral coil + formed rail</th><td>3</td><td>Holds pads between turns and pushes them forward</td><td>Back panel</td></tr>
+              <tr><th scope="row">SMPS (switch-mode power supply)</th><td>1</td><td>Converts mains AC to low-voltage DC for the electronics and motors</td><td>Right side of cabinet</td></tr>
+              <tr><th scope="row">Wiring with spiral wrap, connectors</th><td>—</td><td>Connects motors and switches to the controller</td><td>Along the cabinet side</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">
+          <h3>Control sequence</h3>
+          <p><strong>Idle</strong> → coin pulse received → <strong>credit = 1</strong> → column selected → <strong>motor ON</strong> → turn switch triggers → <strong>motor OFF</strong>, credit cleared → back to idle. If a column is empty or the switch does not trigger in time, the motor should stop and the credit should be kept or refunded.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 TESTING ============ -->
+    <section class="section" id="testing" aria-labelledby="test-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 08</p>
+          <h2 id="test-title">Testing</h2>
+          <p class="sub">What has been shown so far, and what we will measure next.</p>
+        </header>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="test-caption">
+          <table>
+            <caption id="test-caption">Test plan and results</caption>
+            <thead><tr><th scope="col">Test</th><th scope="col">Method</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Coin → dispense</th><td>Insert a valid coin, check that one pad reaches the tray</td><td><span class="label-chip label-chip-ok">Demonstrated</span> see working-demo video</td></tr>
+              <tr><th scope="row">Dispense reliability</th><td>Repeated vends from each coil; count misses and double vends</td><td><span class="label-chip label-chip-warn">To do</span></td></tr>
+              <tr><th scope="row">Invalid coin rejection</th><td>Insert wrong or foreign coins; check they are returned and no pad is given</td><td><span class="label-chip label-chip-warn">To do</span></td></tr>
+              <tr><th scope="row">Time per vend</th><td>Stopwatch from coin insertion to pad in tray</td><td><span class="label-chip label-chip-warn">To do</span></td></tr>
+              <tr><th scope="row">Capacity</th><td>Count pads loaded per coil when full</td><td><span class="label-chip label-chip-warn">To do</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 SAFETY ============ -->
+    <section class="section section-tinted" id="safety" aria-labelledby="safety-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 09</p>
+          <h2 id="safety-title">Safety and maintenance</h2>
+        </header>
+        <ul class="checklist">
+          <li>Switch off and unplug the mains supply before opening the cabinet or touching any wiring.</li>
+          <li>Keep the SMPS covered and all mains connections insulated; have mains wiring and earthing checked by a qualified person.</li>
+          <li>Mount the cabinet firmly on a solid wall, away from direct water splashes in the washroom.</li>
+          <li>Refill with sealed, individually wrapped pads only; keep the tray and coils clean and dry.</li>
+          <li>Keep the door locked; only authorised people should refill stock and collect coins.</li>
+          <li>Check the coins box and coin acceptor regularly for jams.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 10 STATUS ============ -->
+    <section class="section" id="status" aria-labelledby="status-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 10</p>
+          <h2 id="status-title">Build status and future scope</h2>
+        </header>
+        <ul class="status-list">
+          <li><span class="label-chip label-chip-ok">Done</span> CAD model of cabinet, coils, tray and door in SolidWorks</li>
+          <li><span class="label-chip label-chip-ok">Done</span> Cabinet with three spiral dispensers, motors, SMPS and coin acceptor assembled</li>
+          <li><span class="label-chip label-chip-ok">Done</span> Working demo: coin inserted → pad dispensed → collected</li>
+          <li><span class="label-chip label-chip-warn">Next</span> Reliability and coin-rejection testing</li>
+          <li><span class="label-chip">Future</span> UPI / QR-code payment and a free-dispense mode for schools</li>
+          <li><span class="label-chip">Future</span> Low-stock sensor and IoT alert to the refiller</li>
+          <li><span class="label-chip">Future</span> Pairing with a sanitary-pad disposal unit (incinerator)</li>
+        </ul>
+        <div class="card-grid">
+          <article class="card"><h3>Hygienic &amp; contactless</h3><p>Pads stay sealed inside the cabinet until delivered.</p></article>
+          <article class="card"><h3>Affordable &amp; reliable</h3><p>Simple coil mechanism and a coin acceptor; no network needed.</p></article>
+          <article class="card"><h3>Health &amp; dignity</h3><p>Private access at any time, without having to ask anyone.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11 GALLERY ============ -->
+    <section class="section section-tinted" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 11</p>
+          <h2 id="gallery-title">Gallery</h2>
+          <p class="sub">All project photographs and CAD views. Click to enlarge.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Filter gallery">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="build" aria-pressed="false">Build</button>
+          <button class="filter-btn" type="button" data-filter="electronics" aria-pressed="false">Electronics</button>
+          <button class="filter-btn" type="button" data-filter="cad" aria-pressed="false">CAD</button>
+          <button class="filter-btn" type="button" data-filter="demo" aria-pressed="false">Demo</button>
+        </div>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ 12 TEAM ============ -->
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="shell">
+        <header class="title-block">
+          <p class="section-number"><span class="tb-label">SEC</span> 12</p>
+          <h2 id="team-title">Team — Group 17</h2>
+        </header>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <p><strong>Sanitary Pad Vending Machine</strong> — Group 17 engineering journal.</p>
+      <p>Source, photos and videos: <a id="repo-link" href="#">GitHub repository</a>. Front-panel artwork on the physical machine: “Stayhappy”, developed by Nakshatra Technology.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">×</button>
+    <div><img id="lightbox-img" src="" alt=""><p id="lightbox-caption"></p></div>
+  </div>
+</body>
+</html>
