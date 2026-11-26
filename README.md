@@ -1,6 +1,6 @@
-# Sanitary Pad Vending Machine — Group 17
+﻿# Sanitary Pad Vending Machine — Group 17
 
-**Live documentation website:** see the *About* section of this repository (GitHub Pages link).
+**Live documentation website:** https://mayuriw603-maker.github.io/Sanitary-Pad-Vending-Machine/
 
 A wall-mounted, coin-operated machine that dispenses one sanitary pad per coin, designed for schools, colleges and public spaces to give private, hygienic, 24/7 access to sanitary pads.
 
