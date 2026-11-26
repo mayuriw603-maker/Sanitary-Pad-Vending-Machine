@@ -59,10 +59,10 @@ docs/                 written project notes
 ```
 
 ## Team — Group 31
-- Shravni Kalamkar
-- Dikavisha Shinde
-- Shruti Palkhede
-- Mayuri Wagh
+1. Shravni Kalamkar
+2. Dikavisha Shinde
+3. Shruti Palkhede
+4. Mayuri Wagh
 
 **Project Guide:** Dr. Kiran Wakchaure
 

@@ -5,10 +5,10 @@ const PROJECT = {
   repoUrl: "https://github.com/mayuriw603-maker/Sanitary-Pad-Vending-Machine",
   guide: "Dr. Kiran Wakchaure",
   team: [
-    { name: "Shravni Kalamkar", role: "Team member" },
-    { name: "Dikavisha Shinde", role: "Team member" },
-    { name: "Shruti Palkhede", role: "Team member" },
-    { name: "Mayuri Wagh", role: "Team member" },
+    { name: "Shravni Kalamkar", role: "Member 1" },
+    { name: "Dikavisha Shinde", role: "Member 2" },
+    { name: "Shruti Palkhede", role: "Member 3" },
+    { name: "Mayuri Wagh", role: "Member 4" },
   ],
 };
 
@@ -91,13 +91,13 @@ function setupHeader() {
 }
 
 function setupProjectData() {
-  const names = PROJECT.team.map((member) => member.name).join(", ");
+  const names = PROJECT.team.map((member, i) => `${i + 1}. ${member.name}`).join("  ");
   document.querySelectorAll("[data-team-inline]").forEach((el) => (el.textContent = names));
   document.querySelectorAll("[data-guide]").forEach((el) => (el.textContent = PROJECT.guide));
   document.getElementById("repo-link").href = PROJECT.repoUrl;
 
   const grid = document.getElementById("team-grid");
-  const people = [...PROJECT.team, { name: PROJECT.guide, role: "Project guide" }];
+  const people = [...PROJECT.team, { name: PROJECT.guide, role: "Project Guide" }];
   people.forEach((person) => {
     const card = document.createElement("div");
     card.className = "team-card";
