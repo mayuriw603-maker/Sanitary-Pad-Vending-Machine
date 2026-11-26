@@ -91,7 +91,7 @@ function setupHeader() {
 }
 
 function setupProjectData() {
-  const names = PROJECT.team.map((member, i) => `${i + 1}. ${member.name}`).join("  ");
+  const names = PROJECT.team.map((member, i) => `${i + 1}.\u00a0${member.name.replace(/ /g, "\u00a0")}`).join("  ·  ");
   document.querySelectorAll("[data-team-inline]").forEach((el) => (el.textContent = names));
   document.querySelectorAll("[data-guide]").forEach((el) => (el.textContent = PROJECT.guide));
   document.getElementById("repo-link").href = PROJECT.repoUrl;
