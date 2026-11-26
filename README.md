@@ -1,4 +1,4 @@
-﻿# Sanitary Pad Vending Machine — Group 17
+﻿# Sanitary Pad Vending Machine — Group 31
 
 **Live documentation website:** https://mayuriw603-maker.github.io/Sanitary-Pad-Vending-Machine/
 
@@ -58,7 +58,12 @@ media/videos/         demo and CAD videos
 docs/                 written project notes
 ```
 
-## Team — Group 17
-Team member and guide names are listed on the website (edit them in `assets/js/main.js`).
+## Team — Group 31
+- Shravni Kalamkar
+- Dikavisha Shinde
+- Shruti Palkhede
+- Mayuri Wagh
+
+**Project Guide:** Dr. Kiran Wakchaure
 
 *Front-panel artwork on the physical machine: "Stayhappy", developed by Nakshatra Technology.*

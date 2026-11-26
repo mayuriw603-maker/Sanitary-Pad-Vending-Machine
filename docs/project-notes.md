@@ -1,4 +1,4 @@
-# Project notes — Sanitary Pad Vending Machine (Group 17)
+# Project notes — Sanitary Pad Vending Machine (Group 31)
 
 ## Control sequence
 Idle -> coin pulse -> credit = 1 -> column selected -> motor ON -> turn switch triggers -> motor OFF, credit cleared -> idle.
@@ -23,4 +23,3 @@ If a column is empty or the turn switch does not trigger in time, the motor shou
 ## To be added
 - Overall cabinet dimensions from the CAD drawing
 - Coin acceptor / controller model numbers and supply voltage
-- Team member names and project guide

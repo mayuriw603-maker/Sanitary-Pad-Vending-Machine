@@ -1,14 +1,14 @@
-﻿/* Sanitary Pad Vending Machine — Group 17. Page behaviour, gallery and dispense simulator. */
+﻿/* Sanitary Pad Vending Machine — Group 31. Page behaviour, gallery and dispense simulator. */
 
 /* ---------- Project data: edit names here ---------- */
 const PROJECT = {
   repoUrl: "https://github.com/mayuriw603-maker/Sanitary-Pad-Vending-Machine",
-  guide: "[guide name]",
+  guide: "Dr. Kiran Wakchaure",
   team: [
-    { name: "[Student name 1]", role: "Team member" },
-    { name: "[Student name 2]", role: "Team member" },
-    { name: "[Student name 3]", role: "Team member" },
-    { name: "[Student name 4]", role: "Team member" },
+    { name: "Shravni Kalamkar", role: "Team member" },
+    { name: "Dikavisha Shinde", role: "Team member" },
+    { name: "Shruti Palkhede", role: "Team member" },
+    { name: "Mayuri Wagh", role: "Team member" },
   ],
 };
 
