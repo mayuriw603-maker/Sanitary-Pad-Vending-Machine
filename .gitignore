@@ -1,0 +1,50 @@
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# ---- Editors ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Secrets (never commit) ----
+.env
+.env.*
+secrets.h
+credentials.h
+*.pem
+*.key
+
+# ---- SolidWorks temporary / lock files ----
+~$*
+*.SLDBAK
+*.swbak
+*.bak
+
+# ---- KiCad / EDA backups ----
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+_autosave-*
+
+# ---- AutoCAD ----
+*.dwl
+*.dwl2
+*.sv$
+
+# ---- Firmware builds ----
+.pio/
+build/
+*.elf
+*.hex
+*.bin
+*.o
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
