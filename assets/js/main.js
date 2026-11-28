@@ -20,6 +20,10 @@ const GALLERY = [
   { src: "media/images/cad-cabinet-walkthrough-poster.jpg", caption: "SolidWorks cabinet layout", tags: ["cad"] },
   { src: "media/images/cad-door-animation-poster.jpg", caption: "SolidWorks door opening", tags: ["cad"] },
   { src: "media/images/working-demo-poster.jpg", caption: "Working demo: coin acceptor and controller", tags: ["demo", "electronics"] },
+  { src: "media/images/internal_components/vending-controller-closeup.jpg", caption: "Coin acceptor and EDL Vending Controller V2 board inside the door", tags: ["electronics"] },
+  { src: "media/images/internal_components/coin-acceptor-and-vending-controller.jpg", caption: "Coin acceptor wired to the vending controller", tags: ["electronics"] },
+  { src: "media/images/internal_components/motors-smps-wiring-interior.jpg", caption: "Motors, SMPS and wiring inside the cabinet", tags: ["build", "electronics"] },
+  { src: "media/images/internal_components/vending-motor-switch-board.jpg", caption: "Vending motor with its turn-sensing switch board", tags: ["electronics"] },
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
